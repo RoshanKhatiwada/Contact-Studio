@@ -18,7 +18,7 @@
     <!--contact section start-->
     <div class="contact-section">
       <div class="contact-info">
-        <div><i class="fas fa-map-marker-alt"></i>21 Eighteenth Avenue, Austral, 2179, NSW</div>
+        <div><i class="fas fa-map-marker-alt"></i>11 Random Avenue, Australia, 2179, NSW</div>
         <div><i class="fas fa-envelope"></i>roshankhatiwada1@outlook.com</div>
         <div><i class="fas fa-phone"></i>+61 412 345 678</div>
         <div><i class="fas fa-clock"></i>Mon - Fri 8:00 AM to 5:00 PM</div>

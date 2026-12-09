@@ -1,7 +1,6 @@
-config.php
+/config.php
 .env
 .env.*
 .DS_Store
 *.log
 *.zip
-*.rar

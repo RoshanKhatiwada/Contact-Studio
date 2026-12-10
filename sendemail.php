@@ -1,4 +1,5 @@
 <?php
+
 use PHPMailer\PHPMailer\PHPMailer;
 
 $config = ['demo_mode' => true];
@@ -22,7 +23,9 @@ foreach ($form as $field => $value) {
 $length = static function (string $value): int {
     return function_exists('mb_strlen') ? mb_strlen($value, 'UTF-8') : strlen($value);
 };
-$error = static function (string $message): array { return ['type' => 'error', 'message' => $message]; };
+$error = static function (string $message): array {
+    return ['type' => 'error', 'message' => $message];
+};
 if (in_array('', $form, true)) {
     $feedback = $error('Please complete all three fields.');
 } elseif (!filter_var($form['email'], FILTER_VALIDATE_EMAIL)) {
